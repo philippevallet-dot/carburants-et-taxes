@@ -1,8 +1,8 @@
 {
-  "gazole": 1.949,
+  "gazole": 1.95,
   "sp95": 1.966,
-  "e10": 1.9,
-  "stations": 9603,
-  "date": "2026-12-25T21:23:27Z",
+  "e10": 1.901,
+  "stations": 9625,
+  "date": "2026-12-26T11:08:00Z",
   "source": "data.economie.gouv.fr"
 }
